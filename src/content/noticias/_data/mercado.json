@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-29T22:01:27Z",
+  "updated": "2026-11-30T10:39:01Z",
   "moedas": [
     {
       "id": "USD-BRL",
       "nome": "Dólar",
       "valor": 5.5582,
-      "var": -1.65
+      "var": 0.0
     },
     {
       "id": "EUR-BRL",
       "nome": "Euro",
-      "valor": 6.0775,
-      "var": -1.99
+      "valor": 6.0697,
+      "var": -0.13
     },
     {
       "id": "GBP-BRL",
       "nome": "Libra",
-      "valor": 7.2801,
-      "var": -1.71
+      "valor": 7.2729,
+      "var": -0.1
     }
   ],
   "bolsas": [
@@ -53,15 +53,15 @@
       "id": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "regiao": "Europa",
-      "valor": 6089.2,
-      "var": 1.24
+      "valor": 6110.78,
+      "var": 0.35
     },
     {
       "id": "^N225",
       "nome": "Nikkei 225",
       "regiao": "Japão",
-      "valor": 58711.11,
-      "var": 2.11
+      "valor": 60070.75,
+      "var": 2.32
     }
   ],
   "juros": [
