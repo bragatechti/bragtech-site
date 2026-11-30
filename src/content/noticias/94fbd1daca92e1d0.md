@@ -1,0 +1,8 @@
+---
+title: "Selic cairá mais em 2027? Criação de empregos em outubro fica abaixo do esperado e é a pior desde 2020 - Investidor10"
+summary: "Selic cairá mais em 2027? Criação de empregos em outubro fica abaixo do esperado e é a pior desde 2020 Investidor10"
+pubDate: 2026-11-30T20:02:00Z
+category: mercado
+source: "Google Notícias · Selic e Copom"
+sourceUrl: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSTZXNThCbDQzendWSTY4YktkX0RyR1ZMbC1NaUtOVjNRWTgxdFZiSVBQYzFnNDU4bmthWlc1c3otMUN6WGJ1VmNaNXhheXdOajNTYkJwQXVVZnYxSEZMZWJ6R1BZTDhwZkc5NGRqdFF5NHJrMWFFaDZHVC1wZlF1NzJiNUFDdFhBR25ZR09qT0dJYlpaUGJxaHB0QzA3dWRHc1JxbkRHeGFEVTNLclJwY2tma3VlNkxtYUJ3UURwbUl3RUQtMDZBbUU1VXpHTlgzLXVwX0lfR3lVUDZ2UHUw0gHkAUFVX3lxTE1Nbm5JeHRwWTktRmgyME9MdExhcVJ6NFB5Qmg3TFBNWEZXaHd0Rk1ONFQzQTFHRk5lTm5VLUxaWGtmSWp1b0JjVnNrWW5PY0M2TUZCQ0ZlN0hNaFY4b2pUTk5IRWotMWxrVlh6Y1hjdldjQ1h3bUZTNXFvUDhfalp4bE1lUC1lZ1N4RnZsSjgyY2haTFpLX2ZDTW1SbkhTSXNYSGd2VEw4eGpoTjNkMHVfVGZhTlR2ZTV6LXpVRlVEdFFTME5mUURtRGNIaThBbC1jeVlEV0FRYi1oMGNNZTRKNVBLYg?oc=5"
+---
