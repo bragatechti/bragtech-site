@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T02:22:00Z",
+  "updated": "2026-12-06T17:55:02Z",
   "moedas": [
     {
       "id": "USD-BRL",
       "nome": "Dólar",
-      "valor": 5.7034,
-      "var": 1.0
+      "valor": 5.7004,
+      "var": 0.95
     },
     {
       "id": "EUR-BRL",
