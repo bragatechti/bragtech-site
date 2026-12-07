@@ -1,0 +1,8 @@
+---
+title: "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026 - Estadão"
+summary: "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026 Estadão"
+pubDate: 2026-12-06T09:00:00Z
+category: mercado
+source: "Google Notícias · Selic e Copom"
+sourceUrl: "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWXRfN2loMFVRTGxwTDlpckdIakFHMGdvUmlQWURxMk8tQV9Cckcxc0VmWEVOajRobjNGV2dXMWxjQTNhR0ZGRHR5akZ6NWNROVlGWVRhY09pUTJsUV92WmNhb2VLY0twd1NjN0QwNHd4Z2thRlNwZnVLQnptWTN1dE5rR0pTcEd2YWpMYllJNW1yNWtfeFZiVlJuLXdMOVA0QmhrNk00MnljYnBtc0JSZVNsLVEweUxSbU02YkdIQ051OGp0cWR2aDRmaWlGbHZoX2c3dHRBejltNDItbVVLa0hLWGtWbkJOT0xwVkR30gHzAUFVX3lxTE03dlMtVVJJd05GbkZCMEtEbUpSaTVsNXprWVhCZ2F4ZDJQOVVnYlR1bi12ckRoMHZlSlkxckhJdGs2UGc0aGxTbzJnRkVXTUE5alpyeTNyTXNjODh0d1JiSHBvZFRDX2xPdGtZNHhKdC1kOG05ejFjZmVEM1lSdEdDdUx3S004TjJ1M0ZMM2VQVm9zSElZeks3eEpaWks1Q294NmQ4Q3BFcTh2TzJGZ3doaTVjeUJjcDFPMkUzOGlvMUdOdzV1LTlfWnRmZGx5eC1YaU5WVDhSazM4ZV9aVXFiZWxHazAta1lUWV9rNjZPZ25jbw?oc=5"
+---
