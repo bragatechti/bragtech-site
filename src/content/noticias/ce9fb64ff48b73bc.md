@@ -1,0 +1,8 @@
+---
+title: "Reforma Tributária pode fazer Brasil esmagar mais soja e ganhar menos em 2027 - Notícias Agrícolas"
+summary: "Reforma Tributária pode fazer Brasil esmagar mais soja e ganhar menos em 2027 Notícias Agrícolas"
+pubDate: 2026-12-07T15:48:30Z
+category: mercado
+source: "Google Notícias · Reforma Tributária"
+sourceUrl: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQnJOVU9ibUZoQzJaZ1hMVFE1dzBwOW1hQkRkZHM3VjU1emRfZjB3QllqbGwwVnFHX3loS0Qwc0lIM0RIRmlCaGNzQWRzUXlWdU5XdjdsUHN0UVp0YTdtWkJoWXhwTFRQa0lOUUo4UEVXa2p0MFUzMXQ1N1htMEVyempFeXdRaFVDakx5TFVWOUwtTEt5MF9PUnUxQmJHXzUtaC1Md3ZlenRBQzd0R2d5M2FCb3o0NG5mXzh1ZjZDNkdHSTZtREhzN29aVHVLaGZOVXU1c0tYNNIB3AFBVV95cUxQRUJNMl91dnNpTmE5NFMwcGd2R2JiVUJWYXBKTjkzcVdWazZOZVByb2RBaXdGUkdoMUtHTjNieHRVUWpOSkJTUEdPeGduM1pQdnlRUXJBbVhUOXROQ0FLdVdsNmlVUi1SYTFOQ01URk1zYzFVRXhvak9RT3dHc0hBdUNVTE1HVGtFNGJvT2l3OWpqRTUyTTlJbVdxWFEzSE14RDhIZ1ZfYXBHRzFxdkMzaDRjQ0FhNnkxMW8xMUpnWTNzY3pBZWpVazhkZ09OemttdjVnNEFKWmVxdDly?oc=5"
+---
