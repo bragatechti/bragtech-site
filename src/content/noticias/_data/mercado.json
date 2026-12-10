@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-08T21:24:39Z",
+  "updated": "2026-12-10T00:08:11Z",
   "moedas": [
     {
       "id": "USD-BRL",
       "nome": "Dólar",
-      "valor": 5.7086,
-      "var": 0.38
+      "valor": 5.6774,
+      "var": -0.58
     },
     {
       "id": "EUR-BRL",
       "nome": "Euro",
-      "valor": 6.2011,
-      "var": 0.36
+      "valor": 6.1808,
+      "var": -0.36
     },
     {
       "id": "GBP-BRL",
       "nome": "Libra",
-      "valor": 7.429,
-      "var": 0.54
+      "valor": 7.4072,
+      "var": 0.01
     }
   ],
   "bolsas": [
@@ -25,43 +25,43 @@
       "id": "^BVSP",
       "nome": "Ibovespa",
       "regiao": "Brasil",
-      "valor": 167726.17,
-      "var": -0.68
+      "valor": 168112.33,
+      "var": 0.23
     },
     {
       "id": "^GSPC",
       "nome": "S&P 500",
       "regiao": "EUA",
-      "valor": 7257.08,
-      "var": 0.48
+      "valor": 7258.07,
+      "var": 0.01
     },
     {
       "id": "^IXIC",
       "nome": "Nasdaq",
       "regiao": "EUA",
-      "valor": 24026.105,
-      "var": 0.84
+      "valor": 24063.383,
+      "var": 0.16
     },
     {
       "id": "^DJI",
       "nome": "Dow Jones",
       "regiao": "EUA",
-      "valor": 50738.8,
-      "var": 0.63
+      "valor": 50735.17,
+      "var": -0.01
     },
     {
       "id": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "regiao": "Europa",
-      "valor": 6173.87,
-      "var": -0.23
+      "valor": 6210.3,
+      "var": 0.59
     },
     {
       "id": "^N225",
       "nome": "Nikkei 225",
       "regiao": "Japão",
-      "valor": 60012.33,
-      "var": 0.65
+      "valor": 59354.99,
+      "var": -1.1
     }
   ],
   "juros": [
@@ -77,7 +77,7 @@
       "nome": "CDI",
       "valor": 13.65,
       "unidade": "% a.a.",
-      "ref": "07/12/2026"
+      "ref": "08/12/2026"
     },
     {
       "id": "ipca",
