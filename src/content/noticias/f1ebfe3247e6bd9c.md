@@ -1,0 +1,8 @@
+---
+title: "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029 - Estadão"
+summary: "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029 Estadão"
+pubDate: 2026-12-14T16:46:32Z
+category: mercado
+source: "Google Notícias · Selic e Copom"
+sourceUrl: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFUzZkhOT2gtRzJwNnozM1g4QUNkUldrUkhhNEk0NE1OVXprOHdOSFF2NEp5UzlRZmI1S3lsVkN1cnlFMDU0XzhEdFl0R0VxSnlnYk9yOFZEODIzX0xQeVZLVUcyMUw4UmN4OXp5YXN2ZVAtQnRPNlNObUJSYzE3UUF6MGo1SVlRLTFuMmotM0ZzN0REU2M5VlNhcXhFYjdPbFIzeHV3bFVlVWJZTTA4VXR0WWFMcVlLTElSV19oUmVObmh2amV4ei15WEMzYnpkVXVieWVhVHNKV1FDMjF1YlBZUdIB6AFBVV95cUxPcVZRUXN5Z2tCNU1YU2ZyUnAyOXBvNy1WMWJieEo4UmJBRWVpZlpSeUVJNW5rS1lpam9Rc2RNYnFjNTJNREhSVnNuQUpoYXlGSksybGx6RFBLZ1o4cHI0dGRlRWFtYlFmajdsUzdrT05OODdaRmRwUXZwVnk5dDNzNFE4N3FpemV6TnN1cG93S3dDWWpONWtyX3pIM3dYSjY5Mmw2ZjdoMlFPb2RTbHFIdDhUcEFUWEZiVlNwM1FtYWRVbWtxbWJMcm1CU084VlJxREc2V1doZmpKckxkNGs0QnlUZm02ZUxJ?oc=5"
+---
