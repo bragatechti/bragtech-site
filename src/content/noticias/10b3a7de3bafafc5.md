@@ -1,0 +1,8 @@
+---
+title: "Maioria no STF vota para manter cronograma da reforma tributária - Valor Econômico"
+summary: "Maioria no STF vota para manter cronograma da reforma tributária Valor Econômico"
+pubDate: 2026-12-17T23:37:32Z
+category: mercado
+source: "Google Notícias · Reforma Tributária"
+sourceUrl: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNC1xMzhkd0pELUVYb2xsbl9qNWFBOWJweUlEZFBBMkhnQWJiRGVjNzZPVkdIRV9nQ0RESVFIUWZhNzRYUlN2YjJUb1h5RHdTUV9KQ0gya0tnMmRndGtrVVFxc1hUdjFnaWRFTUdzM2liaVlNUUs0TnA4Ql9QTVh6UVg0OW9rcGJNVmdNTXhJMFUtT1pRUHpJeVVBd3hVUUpZSUhrMUxoNU5SVU5IWUVXZnZvWUNLSHdaSDY2cWM0Sy3SAc8BQVVfeXFMTVpsOVBSYUhFZ0hVOUR5OG5VWldvRlI5X3dpUHd4Wk1VUGFKXzRXaW5kRFNRVGpuLTBxdFFBZFJiQktOeVFWa0oxd2F1UkVLTGgtWDU2RDVtRmtjTTM4V2ExQjh0N1lTZ0ZrMjU5cnQ5TExBMU9hWHFFUm00dTFTQ2k3eTdycnp3YUZpcm0tY01ITWtfNFdxbDFsQklCcWtxNXF3YjY1Yld4aXAwc3dUR3BvSWdzaC1Mdm4tRGtXMTJWb3lrb2xzWEd6TWs0Q3B3?oc=5"
+---
