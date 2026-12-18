@@ -1,0 +1,8 @@
+---
+title: "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs - Valor Econômico"
+summary: "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs Valor Econômico"
+pubDate: 2026-12-18T15:01:32Z
+category: mercado
+source: "Google Notícias · Reforma Tributária"
+sourceUrl: "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU2JKY05zaS1jTHhHVFE1LWVUWHloU196TDU0N1JlNF90X3Y4OU9fM2ZZbUhBa1R6a3h3YXJOZnFwVHl4SkpfUndwcjQtM3pBOENMaVVfaW5kSzlYWjQwcmFkRGVCUy13T3hLazJyU1V1bWsweDhRUkQ1U29HN2d0cUF6eExncUNud0JKS09haVZ3ODdqeEJEQ2ZScXJHRDhCRjg0TEcwbXNNc2VIMGk3UndQYzhMZzhQSGh5X3RZV0xaYTA2cnNFQW1lRdIB2gFBVV95cUxPMHBZWUFmRUkxNkRmYjFXWDU3RVdQZWItYTJwQUhjS29rNTh3UWh2eGlUaTFfVHAzVUxtLTZlS2J6MkpHT0xvaVRBVmQxQ2NiRXNGX2d1N2VCUFRtNVB3RkpsaUxsal90WGxjdWMwelYxZWVmSGdRcEFVUHowSG9BMHAtcm9Ic2FLY3RvMk03NzhOY0hQaWNxMnlFbDdBLVlNLTZja01sX3ZMYjFIZFVKUXJqQlB4REhxMFRzTy1TakZQM3BCTUY3cW91TWZRNURpdXJEUzg2THlfQQ?oc=5"
+---
