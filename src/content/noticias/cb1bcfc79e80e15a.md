@@ -1,0 +1,8 @@
+---
+title: "Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log - InfoMoney"
+summary: "Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log InfoMoney"
+pubDate: 2026-12-20T11:00:00Z
+category: mercado
+source: "Google Notícias · Reforma Tributária"
+sourceUrl: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1JmcjB3ZDBodmI2dlJCVUp2SlhxSGRKYzhvSWxqWEVCdXdxQmlkQm5jT3dZX1hlalBfRXYtb1oxOG5rQ3g4RldGWEZhR2tZd1BDODhzSkZOWlVDajNnaGhSNUpabHRWaFhpOTRZX2hVTXBJSW1YQWJtcDBIY3hVb1BJWWM1MkhkOWYyNkdqNUtFSE82RFJaZWtRQVVESThOZk1OcGpIUzNod1dLdmlCdTc3UThyOVVkRFV2RUE4dDFHeFNTMmfSAcsBQVVfeXFMUG94YXQ2WWkzVkxLbHRrZWNZcjlYMHhEaGpxQ1FoeUdUdEtsZllQNFpESmZuaVJwZ3UwVl9ldzRWbDA0MkNLWjdKamJ5WDFBQjFadXlnV1o3dkNELVRUNXprSVl5ZGFUalhZVDQ3eUJ3U2RBbWlzN2E2YTRSLVhGRS14bnNqTmQ4MGJoUEZvRFFpNnZENUdhT2pXT2lZQVJ3VmNFUmxoZnFwaDNfZ2dmWFNSRzVtcEFzRF9DaXRUbDhIcG9fbVFlbGhHc1E?oc=5"
+---
