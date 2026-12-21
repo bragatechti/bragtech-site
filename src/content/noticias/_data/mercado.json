@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-20T15:16:20Z",
+  "updated": "2026-12-21T00:25:19Z",
   "moedas": [
     {
       "id": "USD-BRL",
       "nome": "Dólar",
-      "valor": 5.6782,
-      "var": 0.21
+      "valor": 5.6522,
+      "var": -0.46
     },
     {
       "id": "EUR-BRL",
       "nome": "Euro",
-      "valor": 6.0359,
-      "var": -0.82
+      "valor": 6.0391,
+      "var": 0.05
     },
     {
       "id": "GBP-BRL",
       "nome": "Libra",
       "valor": 7.2273,
-      "var": -0.41
+      "var": 0.0
     }
   ],
   "bolsas": [
@@ -60,8 +60,8 @@
       "id": "^N225",
       "nome": "Nikkei 225",
       "regiao": "Japão",
-      "valor": 60482.35,
-      "var": 1.2
+      "valor": 61187.27,
+      "var": 1.17
     }
   ],
   "juros": [
