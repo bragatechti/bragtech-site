@@ -1,0 +1,9 @@
+---
+title: "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+summary: "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal…"
+pubDate: 2026-12-23T16:07:21Z
+category: ia
+source: "The Verge AI"
+sourceUrl: "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+image: "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+---
