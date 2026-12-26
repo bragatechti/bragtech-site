@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-25T16:37:39Z",
+  "updated": "2026-12-26T01:13:41Z",
   "moedas": [
     {
       "id": "USD-BRL",
       "nome": "Dólar",
-      "valor": 5.6474,
-      "var": 0.1
+      "valor": 5.6436,
+      "var": 0.03
     },
     {
       "id": "EUR-BRL",
       "nome": "Euro",
-      "valor": 6.0431,
-      "var": -0.05
+      "valor": 6.0448,
+      "var": -0.02
     },
     {
       "id": "GBP-BRL",
       "nome": "Libra",
-      "valor": 7.2301,
-      "var": 0.08
+      "valor": 7.2321,
+      "var": 0.11
     }
   ],
   "bolsas": [
