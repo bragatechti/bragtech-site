@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:15:20Z",
+  "updated": "2027-01-01T01:55:49Z",
   "moedas": [
     {
       "id": "USD-BRL",
@@ -10,14 +10,14 @@
     {
       "id": "EUR-BRL",
       "nome": "Euro",
-      "valor": 6.0382,
-      "var": -0.18
+      "valor": 6.0158,
+      "var": 0.0
     },
     {
       "id": "GBP-BRL",
       "nome": "Libra",
-      "valor": 7.2547,
-      "var": 0.07
+      "valor": 7.2307,
+      "var": 0.0
     }
   ],
   "bolsas": [
@@ -32,22 +32,22 @@
       "id": "^GSPC",
       "nome": "S&P 500",
       "regiao": "EUA",
-      "valor": 7234.98,
-      "var": -1.32
+      "valor": 7265.61,
+      "var": -0.9
     },
     {
       "id": "^IXIC",
       "nome": "Nasdaq",
       "regiao": "EUA",
-      "valor": 24347.633,
-      "var": -1.55
+      "valor": 24493.168,
+      "var": -0.96
     },
     {
       "id": "^DJI",
       "nome": "Dow Jones",
       "regiao": "EUA",
-      "valor": 49344.65,
-      "var": -1.24
+      "valor": 49520.78,
+      "var": -0.88
     },
     {
       "id": "^STOXX50E",
