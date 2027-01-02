@@ -1,0 +1,8 @@
+---
+title: "‘Financial Times’ cita reforma tributária do Brasil como a mais complexa do mundo - Diário do Poder"
+summary: "‘Financial Times’ cita reforma tributária do Brasil como a mais complexa do mundo Diário do Poder"
+pubDate: 2027-01-01T20:55:00Z
+category: mercado
+source: "Google Notícias · Reforma Tributária"
+sourceUrl: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWNPcWxoY2FuNlRjdE0tVEpoSzItUUxYOV9vazBSN3NGNjhhcUlTSTgxcWtMN2pYdUhQdkpRV2VNYmFCaUJiaE5aUVlBV3kyTkZ2RFhPdFN0bTAzZzAyZ2FFWlZZQnpzMG1HaXFYbl90VGxlNjl1UVhCYy1oTDlzdUlCSXdmODQzRkItSU1TVlYxXzd3T2pOS0JCemVSYi03LTNNS1VLeEFUQ1l3UTlmNFBzS3BiU3Z5ckllZ0RSMEJYXzVERldnQzZFbGtzYWFCU1HSAdcBQVVfeXFMTWFjNHpXWVpWN180TGVOWkFZUlljUmRsWEhzaVRvdFptZzRIakZycUFTcklYY2tubFJGYnNGaW5CREZqbFlVcDJOdTRqSkRwY0YxZTBGWE5JU3cxOVlDeHc3ek1FOVZtX0VROHlOaks1eTFrd0sySlRFU3RpaDVCS09iV1RQM0pVS0dDcl82WDZZVlFwMlYySFNFVE9SMDBXd3R2VmtaTUhtZVVWQlAwZjhITkpvcGNrLVhTWEI4OTBKdVlsZ0hwY3VNRm9NX1Rvc2VIck10NjQ?oc=5"
+---
